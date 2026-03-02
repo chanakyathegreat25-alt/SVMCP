@@ -1,4 +1,4 @@
-# mcp940
+# SVMCP
 Source code of minecraft 1.12
 ## How to run
 **Note: Please prepare proxy tools such as SSR because of large project file size.**
@@ -6,7 +6,7 @@ Source code of minecraft 1.12
 Clone this project from github to your workspace:
 
 ```shell script
-git clone https://github.com/WangTingZheng/mcp940
+git clone https://github.com/chanakyathegreat25-alt/SVMCP.git
 cd mcp940
 ```
 Open IDEA, open another project and select:
